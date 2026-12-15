@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GloveBox</string>
+    <string name="widget_label_fuel">Fuel &amp; Mileage</string>
+    <string name="widget_desc_fuel">Average mileage, estimated tank range, and 1-tap fuel log</string>
+    <string name="widget_label_service">Service &amp; PUC</string>
+    <string name="widget_desc_service">Traveled KM since last service, KM/days left, and PUC countdown</string>
+    <string name="widget_label_dickey">Dickey Vault</string>
+    <string name="widget_desc_dickey">RC, Insurance, PUC &amp; Licence readiness with 1-tap vault access</string>
+    <string name="widget_label_compact">Smart Brain Scan</string>
+    <string name="widget_desc_compact">Compact bike status and instant photo/UPI scan shortcut</string>
+</resources>

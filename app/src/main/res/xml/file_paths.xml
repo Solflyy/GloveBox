@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="camera_cache" path="." />
+    <files-path name="saved_scans" path="scans/" />
+    <files-path name="vault_docs" path="vault/" />
+    <files-path name="exports" path="exports/" />
+</paths>
